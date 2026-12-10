@@ -81,7 +81,7 @@ while True:
         print("Minimum Value:", min(data))
         print("Maximum Value:", max(data))
         print("Sum of Elements:", sum(data))
-        print("Average Value:", round(sum(data) / len(data), 2))
+        print("Average Value:", round(sum(data) / len(data), 2))                             
 
     elif choice == "7":
         print("Exiting the program. Goodbye!")
