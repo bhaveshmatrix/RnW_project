@@ -21,7 +21,7 @@ while True:
         if len(data) == 0:
             print("No Data Available..!")
             print("plz try again..!")
-            continue
+            continue 
 
         print("Data Summary:")
         print("Total Elements:", len(data))
