@@ -3,7 +3,7 @@ print("--- Python OOP Project: Employee Management System ---")
 
             # Employee Class
 class Employee:
-    def __init__(self, emp_id , name , age, salary ):
+    def __init__(self, emp_id, name, age, salary):
         self.__emp_id = emp_id
         self.name = name
         self.age = age
@@ -17,10 +17,10 @@ class Employee:
         self.__salary = salary
 
     def display(self):
-        print("ID:", self.__emp_id)
         print("Name:", self.name)
-        print("Age:", self.age)
-        print("Salary:", self.__salary)
+        print("Age:", self.age)   
+        print("Employee ID:", self.__emp_id)
+        print("Salary: $", self.__salary)
 
 
             # Person Class
@@ -46,89 +46,94 @@ class Manager(Employee):
         print("Department:", self.department)
 
 
-            # Developer Class
-class Developer(Employee):
-    def __init__(self, emp_id, name, age, salary, language):
-        super().__init__(emp_id, name, age, salary)
-        self.language = language
-
-    def display(self):
-        print("\nDeveloper Details:")
-        super().display()
-        print("Language:", self.language)
-
-
             # Store Records
 records = {
     "Person": [],
     "Employee": [],
-    "Manager": [],
-    "Developer": []
+    "Manager": []
 }
 
 while True:
-    print("--Select an option--")
-    print("\n1. Create Person")
-    print("2. Create Employee")
-    print("3. Create Manager")
-    print("4. Create Developer")
-    print("5. Show Details")
-    print("6. Exit")
 
-    choice = input("Enter your choice: ")
+    print("\n--- Choose an operation ---")
+    print("1. Create a Person")
+    print("2. Create an Employee")
+    print("3. Create a Manager")
+    print("4. Show Details")
+    print("5. Exit")
+
+    choice = input("\nEnter your choice: ")
 
     if choice == '1':
+
         name = input("Enter name: ")
         age = int(input("Enter age: "))
+
         person = Person(name, age)
         records["Person"].append(person)
+
         print("Person created successfully!!")
 
     elif choice == '2':
+
         emp_id = input("Enter Employee ID: ")
         name = input("Enter name: ")
         age = int(input("Enter age: "))
         salary = float(input("Enter salary: "))
+
         employee = Employee(emp_id, name, age, salary)
         records["Employee"].append(employee)
+
         print("Employee created successfully!!")
 
     elif choice == '3':
+
         emp_id = input("Enter Employee ID: ")
         name = input("Enter name: ")
         age = int(input("Enter age: "))
         salary = float(input("Enter salary: "))
         department = input("Enter department: ")
+
         manager = Manager(emp_id, name, age, salary, department)
         records["Manager"].append(manager)
+
         print("Manager created successfully!!")
 
     elif choice == '4':
-        emp_id = input("Enter Employee ID: ")
-        name = input("Enter name: ")
-        age = int(input("Enter age: "))
-        salary = float(input("Enter salary: "))
-        language = input("Enter programming language: ")
-        developer = Developer(emp_id, name, age, salary, language)
-        records["Developer"].append(developer)
-        print("Developer created successfully!!")
 
+        print("\nChoose details to show:")
+        print("1. Person")
+        print("2. Employee")
+        print("3. Manager")
+
+        detail_choice = input("Enter your choice: ")
+
+        if detail_choice == '1':
+            category = "Person"
+
+        elif detail_choice == '2':
+            category = "Employee"
+
+        elif detail_choice == '3':
+            category = "Manager"
+
+        else:
+            print("Invalid choice!")
+            continue
+
+        print(f"\n{category} Details:")
+
+        for item in records[category]:
+                        item.display()
+
+        else:
+            print("No records found.")
+
+        
     elif choice == '5':
-        print("\n--- Details ---")
-        for category, items in records.items():
-            print(f"\n{category} Records:")
-            if not items:
-                print("No records found.")
-            for item in items:
-                item.display()
 
-    elif choice == '6':
         print("Exiting the program.")
         break
+
     else:
         print("Invalid choice. Please try again.")
-
-    
-
-
-
