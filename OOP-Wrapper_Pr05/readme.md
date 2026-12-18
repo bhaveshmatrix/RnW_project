@@ -1,179 +1,100 @@
-# Employee Management System | Python OOP Project 05
+# Employee Management System – Python OOP Project
 
 ## 📌 Project Overview
 
-The Employee Management System is a menu-driven Python application developed using Object-Oriented Programming (OOP) concepts.
+The Employee Management System is a menu-driven Python project developed using Object-Oriented Programming (OOP) concepts.
 
-This project demonstrates how classes, objects, inheritance, encapsulation, polymorphism, and other OOP features can be used to build a structured and reusable application.
+This project allows users to create Person, Employee, and Manager records and display their details through a simple interactive menu.
 
-The system allows users to create and manage different types of records, including Persons, Employees, Managers, and Developers.
-
----
+The main objective of this project is to understand and implement Python OOP concepts such as Classes, Objects, Encapsulation, Inheritance, Polymorphism, and Constructors.
 
 ## 🚀 Features
 
 - Create Person Records
 - Create Employee Records
 - Create Manager Records
-- Create Developer Records
-- Store records in separate categories
-- Display all stored records
-- Display individual category details
-- Handle multiple objects using lists
-- Menu-driven program with continuous execution
-- Exit the application safely
+- Display Person Details
+- Display Employee Details
+- Display Manager Details
+- Store multiple records using Lists and Dictionaries
+- Interactive menu-driven interface
+- Separate classes for different record types
 
----
-
-## 🧠 Object-Oriented Programming Concepts
-
-This project covers the following Python OOP concepts:
+## 🧠 OOP Concepts Implemented
 
 ### 1. Classes and Objects
-- Created multiple classes: `Person`, `Employee`, `Manager`, and `Developer`.
-- Created objects to store and manage individual records.
+- Created separate classes for Person, Employee, and Manager.
+- Created objects dynamically based on user input.
 
 ### 2. Constructor (`__init__`)
 - Used constructors to initialize object attributes.
-- Automatically executes when an object is created.
+- Assigned values such as name, age, employee ID, salary, and department.
 
 ### 3. Encapsulation
-- Used private attributes such as `__emp_id` and `__salary`.
-- Demonstrates controlled access to employee information.
+- Used private attributes `__emp_id` and `__salary` inside the Employee class.
+- Implemented getter and setter methods to access and update private attributes.
 
-### 4. Getter and Setter Methods
-- Getter method is used to retrieve private attribute values.
-- Setter method is used to update private attribute values.
+### 4. Inheritance
+- Manager class inherits from the Employee class.
+- Used `super()` to initialize parent class attributes.
 
-### 5. Inheritance
-- `Manager` and `Developer` classes inherit from the `Employee` class.
-- Reuses parent class properties and methods.
-
-### 6. Super() Function
-- Used `super()` to call the parent class constructor.
-- Reuses the parent class `display()` method.
-
-### 7. Method Overriding
-- `Manager` and `Developer` classes override the `display()` method.
-- Each child class displays its additional information.
-
-### 8. Polymorphism
-- Different objects use the same `display()` method name.
-- Each object executes the appropriate class-specific method.
-
-### 9. Lists and Dictionaries
-- Used lists to store multiple objects.
-- Used a dictionary named `records` to organize records by category.
-
-### 10. Loops and Conditional Statements
-- Used `while` loop to continuously display the menu.
-- Used `if-elif-else` statements to handle user choices.
-- Used `for` loops to display stored records.
-
----
+### 5. Polymorphism (Method Overriding)
+- The Manager class overrides the `display()` method of the Employee class.
+- Used `super().display()` to reuse the parent class display functionality.
 
 ## 📂 Project Structure
 
-```text
-RnW_project/
-│
-└── OOP-Wrapper_Pr05/
-    │
-    ├── OOP-Wrapper_Pr05.py
-    └── README.md
-```
+| Class / Component | Description |
+|---|---|
+| Employee | Stores employee ID, name, age, and salary. |
+| Person | Stores name and age. |
+| Manager | Inherits Employee and stores department details. |
+| Records | Dictionary containing Person, Employee, and Manager lists. |
 
----
+## ⚙️ Menu Options
 
-## 💻 Technologies Used
+The program provides the following operations:
+
+1. Create a Person
+2. Create an Employee
+3. Create a Manager
+4. Show Details
+5. Exit
+
+## 🛠️ Technologies Used
 
 - Python 3
-- Object-Oriented Programming (OOP)
-- Visual Studio Code
-- Git and GitHub
+- Object-Oriented Programming
+- Lists and Dictionaries
+- Conditional Statements
+- Loops
+- User Input Handling
 
----
+## ▶️ How to Run
 
-## ⚙️ How to Run the Project
+1. Clone or download the repository.
+2. Open the project folder in Visual Studio Code.
+3. Open the Employee Management System Python file.
+4. Run the Python program.
+5. Select an operation from the menu.
 
-**Step 1:** Make sure Python 3 is installed.
-
-**Step 2:** Clone or download this repository.
-
-**Step 3:** Open the project folder in Visual Studio Code.
-
-**Step 4:** Open the terminal and run:
-
-```bash
-python OOP-Wrapper_Pr05.py
-```
-
-**Step 5:** Select an option from the menu to create records or display details.
-
----
-
-## 📋 Available Menu Options
-
-| Option | Description |
-|---|---|
-| 1 | Create Person |
-| 2 | Create Employee |
-| 3 | Create Manager |
-| 4 | Create Developer |
-| 5 | Show Details |
-| 6 | Exit |
-
----
-
-## 📸 Program Output
-
-The application displays a menu where users can select different operations.
-
-Example:
-
-```text
---- Python OOP Project: Employee Management System ---
-
---Select an option--
-
-1. Create Person
-2. Create Employee
-3. Create Manager
-4. Create Developer
-5. Show Details
-6. Exit
-
-Enter your choice:
-```
-
----
-
-## 🎯 Learning Objectives
+## 📚 Learning Outcomes
 
 Through this project, I practiced:
 
-- Understanding and implementing OOP principles.
-- Creating reusable classes and objects.
-- Applying inheritance and encapsulation.
-- Working with private attributes.
-- Using getter and setter methods.
-- Understanding method overriding and polymorphism.
-- Managing multiple records using lists and dictionaries.
-- Building menu-driven Python applications.
-
----
+- Implementing OOP concepts in Python.
+- Creating and managing multiple classes.
+- Understanding inheritance and method overriding.
+- Applying encapsulation using private attributes.
+- Managing multiple objects using lists and dictionaries.
+- Building an interactive menu-driven Python application.
 
 ## 👨‍💻 Author
 
 **Bhavesh Patil**
 
-GitHub: [@bhaveshmatrix](https://github.com/bhaveshmatrix)
-
-Project: Python OOP Practice – Project 05
-
-**Learning Platform:** Red & White Multimedia Education
+GitHub: [bhaveshmatrix](https://github.com/bhaveshmatrix)
 
 ---
 
-*This project was developed as part of my Python and Data Science learning journey.*
-
+*This project was developed as part of my Python programming and OOP learning journey at Red & White Multimedia Education.*
