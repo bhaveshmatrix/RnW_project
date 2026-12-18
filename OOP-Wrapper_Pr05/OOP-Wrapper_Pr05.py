@@ -113,8 +113,6 @@ while True:
         records["Developer"].append(developer)
         print("Developer created successfully!!")
 
-
-    
     elif choice == '5':
         print("\n--- Details ---")
         for category, items in records.items():
@@ -131,4 +129,6 @@ while True:
         print("Invalid choice. Please try again.")
 
     
+
+
 
