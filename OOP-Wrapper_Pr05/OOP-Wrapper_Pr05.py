@@ -1,7 +1,7 @@
 print("--- Python OOP Project: Employee Management System ---")
 
 
-            # Employee Class
+            # Employee Class  
 class Employee:
     def __init__(self, emp_id, name, age, salary):
         self.__emp_id = emp_id
