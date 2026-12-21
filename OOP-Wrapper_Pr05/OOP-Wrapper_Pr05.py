@@ -17,7 +17,7 @@ class Employee:
         self.__salary = salary
 
     def display(self):
-        print("Name:", self.name)
+        print("Name:", self.name) 
         print("Age:", self.age)   
         print("Employee ID:", self.__emp_id)
         print("Salary: $", self.__salary)
