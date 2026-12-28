@@ -123,7 +123,7 @@ while True:
 
         print(f"\n{category} Details:")
 
-        for item in records[category]:
+                    for item in records[category]:
                         item.display()
 
         else:
