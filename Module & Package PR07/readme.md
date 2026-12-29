@@ -97,7 +97,7 @@ Select an option from the main menu and enter the required information to perfor
 
 The main purpose of this project is to understand and implement Python modules and packages, use built-in libraries, create custom modules, and perform different operations through a menu-driven program.
 
-## Developed By
+## Author By
 
 **Bhavesh Patil**
 
