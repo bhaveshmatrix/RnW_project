@@ -1,7 +1,7 @@
 print("--- Python OOP Project: Employee Management System ---")
 
 
-            # Employee Class
+            # Employee Class  
 class Employee:
     def __init__(self, emp_id, name, age, salary):
         self.__emp_id = emp_id
@@ -17,7 +17,7 @@ class Employee:
         self.__salary = salary
 
     def display(self):
-        print("Name:", self.name)
+        print("Name:", self.name) 
         print("Age:", self.age)   
         print("Employee ID:", self.__emp_id)
         print("Salary: $", self.__salary)
@@ -123,7 +123,7 @@ while True:
 
         print(f"\n{category} Details:")
 
-        for item in records[category]:
+            for item in records[category]:
                         item.display()
 
         else:
